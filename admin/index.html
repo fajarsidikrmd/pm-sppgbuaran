@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>sppgbuaran. — Pusat Kendali</title>
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Kendali SPPG">
+  <meta name="theme-color" content="#1D1D1F">
+  <link rel="manifest" href="/pm-sppgbuaran/admin/manifest.json">
+  <link rel="apple-touch-icon" href="/pm-sppgbuaran/admin/icon-admin-192.png">
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #F5F5F7; }
+    iframe { border: none; width: 100%; height: 100%; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="gasAdminFrame" src="https://script.google.com/macros/s/AKfycbzyvqiKvx51DhSNcnUHxR1l4YEjdVy1ONu6m86W-5Dv_VtidRf5Hg2PFUxUxHwUqeJkJw/exec?app=admin" allow="camera; geolocation; clipboard-read; clipboard-write"></iframe>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/pm-sppgbuaran/admin/sw.js').catch(function() {});
+    }
+  </script>
+</body>
+</html>
