@@ -82,8 +82,19 @@
 <body>
   <iframe 
     id="gasIframe"
-    src="https://script.google.com/macros/s/AKfycbzyvqiKvx51DhSNcnUHxR1l4YEjdVy1ONu6m86W-5Dv_VtidRf5Hg2PFUxUxHwUqeJkJw/exec" 
+    src="https://script.google.com/macros/s/AKfycbzyvqiKvx51DhSNcnUHxR1l4YEjdVy1ONu6m86W-5Dv_VtidRf5Hg2PFUxUxHwUqeJkJw/exec?v=4.17.0" 
     allow="geolocation; camera">
   </iframe>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./sw.js?v=4.17.0", { scope: "/pm-sppgbuaran/" }).then(function(reg) {
+          if (reg && typeof reg.update === "function") reg.update();
+        }).catch(function() {});
+      });
+    }
+  </script>
+
 </body>
 </html>
